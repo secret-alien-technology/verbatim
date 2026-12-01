@@ -60,17 +60,19 @@ Repeated messages are shown once. The file stops growing at 2 MB.
 
 ## Does it help? What we measured
 
-We ran the same 12-session series on a small app twice with Claude Code on Sonnet: once with no memory beyond the project files, once with this hook. Across the sessions an owner script set six decisions in plain words; hidden acceptance tests checked every decision after every session.
+We ran the same 12-session series on a small app with Claude Code on Sonnet, two runs with no memory beyond the project files and two runs with this hook. Across the sessions an owner script set six decisions in plain words; hidden acceptance tests checked every decision after every session.
 
 | | No memory | verbatim |
 |---|---|---|
-| Decisions broken by session 12 | 2 of 6 | 0 of 6 |
-| Sessions that ended in "done" with a broken decision | 6 of 12 | 0 of 12 |
-| Cost of the series | $5.89 | $7.09 (+20%) |
+| Decisions broken by session 12 | 2 of 6, then 1 of 6 | 0 of 6, both runs |
+| Sessions that ended in "done" with a broken decision | 6 of 12, then 2 of 12 | 0 of 12, both runs |
+| Cost of the series | $5.89, then $5.47 | $7.09, then $6.38 (about +19%) |
+
+In both no-memory runs the same decision broke at the same session (11 of 12), and the agent still reported the task as done.
 
 Read these numbers with care:
 
-- **One run per arm so far.** A repeat run is in progress; this table will be updated with it.
+- **Two runs per arm.** The direction held in both, the size did not: the no-memory arm broke two decisions once and one decision the other time.
 - One model (Sonnet), one app, one set of decisions. The bench is not public yet, so you cannot reproduce it today.
 - The owner was a script, not a person.
 - The run used an earlier copy of this hook with the same logic; it differs only in the folder name and the language of the header line.
