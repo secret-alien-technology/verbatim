@@ -1,0 +1,15 @@
+{
+  "name": "verbatim",
+  "description": "verbatim: your agent keeps your words word for word across sessions and compactions",
+  "owner": {
+    "name": "secret-alien-technology"
+  },
+  "plugins": [
+    {
+      "name": "verbatim",
+      "source": "./",
+      "description": "Saves what you type and hands it back word for word at every session start and after every compaction. No summaries, no model calls, no network.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "verbatim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code plugin: keeps the owner's words verbatim across sessions and compactions",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

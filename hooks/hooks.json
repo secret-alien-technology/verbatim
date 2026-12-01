@@ -1,0 +1,27 @@
+{
+  "description": "Records what the owner types (UserPromptSubmit) and gives it back word for word at every session start and after every compaction (SessionStart). No model calls, no network.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/verbatim.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/verbatim.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

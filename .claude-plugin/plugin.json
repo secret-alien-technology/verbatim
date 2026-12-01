@@ -1,0 +1,12 @@
+{
+  "name": "verbatim",
+  "version": "0.1.0",
+  "description": "Your agent keeps your words word for word. Everything you type is saved in the project and handed back at every session start and after every compaction. No summaries, no model calls, no network.",
+  "author": {
+    "name": "secret-alien-technology"
+  },
+  "homepage": "https://github.com/secret-alien-technology/verbatim",
+  "repository": "https://github.com/secret-alien-technology/verbatim",
+  "license": "MIT",
+  "keywords": ["memory", "compaction", "context", "decisions", "hooks"]
+}
